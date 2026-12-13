@@ -1,5 +1,5 @@
 // Derin Atila 251ADC003
-// Resources used: Claude (AI), chat link:
+// Resources used: Claude (AI), chat link: https://claude.ai/share/46051508-ca57-4058-8c15-ca74f7f27ea2
 
 package main
 
